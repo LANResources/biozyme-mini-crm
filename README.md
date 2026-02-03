@@ -6,7 +6,7 @@ Welcome! This take-home exercise is designed to evaluate your ability to work wi
 
 ## 🧱 Tech Stack (Pre-Installed)
 
-- **Ruby** 3.3.9
+- **Ruby** 3.3.10
 - **Rails** 7.2.2.2
 - **PostgreSQL**
 - **Devise** for authentication (`User` model)
@@ -121,7 +121,7 @@ But if you want to, you can add either **RSpec** or **Minitest**.
 Please submit either:
 
 - A link to your public **GitHub repository**, or
-- A `.zip` archive containing the full Rails app.
+- A link to your private **GitHub repository** (ensure that the Github user **reed** has access to view)
 
 This README should be appended to include:
 
@@ -129,7 +129,7 @@ This README should be appended to include:
 - A short note on your design choices.
 - Any trade-offs or TODOs if you ran out of time.
 
-Provide answers to the questions listed in the QUESTIONS.md file.  You can either commit your answers in that file, or include them in your email providing the repository link (or `.zip` archive).
+Provide answers to the questions listed in the QUESTIONS.md file.  You can either commit your answers in that file, or include them in your email providing the repository link.
 
 ---
 
